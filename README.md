@@ -102,4 +102,4 @@ SELECT * FROM vista_resumen_reservas;
 
 ## Créditos
 
-**Autor:** [Juan Sebasti+an Torres Benitez]
+**Autor:** [Juan Sebastián Torres Benitez]
