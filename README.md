@@ -19,14 +19,11 @@ el valor de las reservas (con IVA) y auditar los cambios de precio por hora.
 ```
 eventos-premier-db/
 ├── README.md
-├── 00_ejecutar_todo.sql        # Script maestro: instala todo en orden
 ├── scripts/
-│   ├── 01_creacion.sql         # CREATE DATABASE, CREATE TABLE, datos de prueba
-│   ├── 02_funciones.sql        # Funciones personalizadas
-│   ├── 03_triggers.sql         # Triggers de control y auditoría
-│   └── 04_vistas_consultas.sql # Vista y consultas SQL
-└── pruebas/
-    └── pruebas_triggers.sql    # INSERT/DELETE/UPDATE de prueba manual
+│   ├── eventos_premiere.sql         # CREATE DATABASE, CREATE TABLE, datos de prueba
+│   ├── funciones.sql        # Funciones personalizadas
+│   ├── Triggers.sql         # Triggers de control y auditoría
+│   └── consultas.sql # Vista y consultas SQL
 ```
 
 ## Instrucciones de ejecución (consola)
@@ -39,10 +36,10 @@ eventos-premier-db/
 ### Ejecutar los scripts por separado 
 
 ```bash
-mysql -u root -p < scripts/01_creacion.sql
-mysql -u root -p < scripts/02_funciones.sql
-mysql -u root -p < scripts/03_triggers.sql
-mysql -u root -p < scripts/04_vistas_consultas.sql
+mysql -u root -p < scripts/eventos_premiere.sql
+mysql -u root -p < scripts/funciones.sql
+mysql -u root -p < scripts/Triggers.sql
+mysql -u root -p < scripts/consultas.sql
 ```
 Deben ejecutarse en ese orden, ya que cada uno depende del anterior
 (las funciones y triggers necesitan las tablas creadas; las consultas
