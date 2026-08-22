@@ -2,6 +2,7 @@
 --FUNCIONES--
 
 --calcular_total_reserva--
+USE eventos_premiere;
 DELIMITER //
 
 CREATE FUNCTION calcular_total_reserva(
@@ -16,7 +17,7 @@ END //
 
 DELIMITER ;
 
-SELECT calcular_total_reserva(80000, 3);
+
 
 --verificar_disponibilidad--
 DELIMITER //
@@ -46,9 +47,3 @@ BEGIN
 END //
 
 DELIMITER ;
-
-SELECT verificar_disponibilidad(
-    1,
-    '2026-08-17 13:00:00',
-    '2026-08-17 15:00:00'
-);

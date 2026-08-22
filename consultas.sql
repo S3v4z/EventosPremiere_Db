@@ -1,5 +1,5 @@
 -- Reservas en rango de fechas--
-
+USE eventos_premiere;
 SELECT r.id_reserva, cl.nombre AS cliente, s.nombre AS salon,
     r.fecha_inicio, r.fecha_fin, r.valor_total
 FROM reserva r

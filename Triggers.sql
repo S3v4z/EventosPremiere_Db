@@ -1,7 +1,7 @@
 --TRIGGERS--
 
 --actualizar_estado_salon_trigger--
-
+USE eventos_premiere;
 DELIMITER //
 
 CREATE TRIGGER actualizar_estado_salon_trigger
