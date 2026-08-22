@@ -1,8 +1,10 @@
 
---FUNCIONES--
 
---calcular_total_reserva--
+
 USE eventos_premiere;
+
+-- calcular_total_reserva
+DROP FUNCTION IF EXISTS calcular_total_reserva;
 DELIMITER //
 
 CREATE FUNCTION calcular_total_reserva(
@@ -18,8 +20,8 @@ END //
 DELIMITER ;
 
 
-
---verificar_disponibilidad--
+-- verificar_disponibilidad
+DROP FUNCTION IF EXISTS verificar_disponibilidad;
 DELIMITER //
 
 CREATE FUNCTION verificar_disponibilidad(
