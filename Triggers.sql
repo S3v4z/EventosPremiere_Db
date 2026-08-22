@@ -1,4 +1,4 @@
---TRIGGERS--
+
 
 --actualizar_estado_salon_trigger--
 USE eventos_premiere;
