@@ -36,10 +36,10 @@ eventos-premier-db/
 ### Ejecutar los scripts por separado 
 
 ```bash
-mysql -u root -p < scripts/eventos_premiere.sql
-mysql -u root -p < scripts/funciones.sql
-mysql -u root -p < scripts/Triggers.sql
-mysql -u root -p < scripts/consultas.sql
+mysql -u root -p eventos_premiere.sql
+mysql -u root -p funciones.sql
+mysql -u root -p Triggers.sql
+mysql -u root -p consultas.sql
 ```
 Deben ejecutarse en ese orden, ya que cada uno depende del anterior
 (las funciones y triggers necesitan las tablas creadas; las consultas
