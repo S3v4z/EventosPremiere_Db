@@ -1,7 +1,7 @@
-
-
---actualizar_estado_salon_trigger--
 USE eventos_premiere;
+
+-- actualizar_estado_salon_trigger
+DROP TRIGGER IF EXISTS actualizar_estado_salon_trigger;
 DELIMITER //
 
 CREATE TRIGGER actualizar_estado_salon_trigger
@@ -14,12 +14,10 @@ BEGIN
 END //
 
 DELIMITER ;
-SELECT * FROM salon;
 
---liberar_salon_trigger--
 
-SELECT * FROM salon;
-
+-- liberar_salon_trigger
+DROP TRIGGER IF EXISTS liberar_salon_trigger;
 DELIMITER //
 
 CREATE TRIGGER liberar_salon_trigger
@@ -33,8 +31,9 @@ END //
 
 DELIMITER ;
 
---auditoria_precios_trigger--
 
+-- auditoria_precios_trigger
+DROP TRIGGER IF EXISTS auditoria_precios_trigger;
 DELIMITER //
 
 CREATE TRIGGER auditoria_precios_trigger
